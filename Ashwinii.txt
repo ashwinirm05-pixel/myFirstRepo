@@ -1,0 +1,9 @@
+Git Ubuntu 
+sudo apt install
+sudo apt update 
+password - ubuntu/student
+sudo apt install git
+
+Git Windows
+https://git-scm.com/downloads
+git --version
